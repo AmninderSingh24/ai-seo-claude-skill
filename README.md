@@ -30,7 +30,7 @@ It is a **Claude Skill**: a folder with a `SKILL.md` file that Claude Code (or a
 Copy the skill folder into your Claude skills directory:
 
 ```powershell
-git clone https://github.com/YOUR-USER/ai-seo-claude-skill.git "$env:USERPROFILE\.claude\skills\ai-visibility-tracker"
+git clone https://github.com/AmninderSingh24/ai-seo-claude-skill.git "$env:USERPROFILE\.claude\skills\ai-visibility-tracker"
 ```
 
 On macOS or Linux, use `~/.claude/skills/ai-visibility-tracker`. Then ask Claude something like "What does ChatGPT say about my brand?" and it will load the skill.
