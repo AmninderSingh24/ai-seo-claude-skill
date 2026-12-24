@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+examples/_demo-data/
+ai-seo-data/
